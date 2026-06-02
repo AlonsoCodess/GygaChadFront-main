@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|c:\\users\\nilve\\onedrive\\documents\\2026-1\\program 3\\lab07\\gigachadsys\\gigachadsys\\gigachadsys\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|solutionrelative:gigachadsys\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|c:\\users\\nilve\\onedrive\\documents\\2026-1\\program 3\\lab07\\gigachadsys\\gigachadsys\\gigachadsys\\components\\layout\\adminlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|solutionrelative:gigachadsys\\components\\layout\\adminlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|c:\\users\\nilve\\onedrive\\documents\\2026-1\\program 3\\lab07\\gigachadsys\\gigachadsys\\gigachadsys\\components\\pages\\admininicio.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|solutionrelative:gigachadsys\\components\\pages\\admininicio.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|c:\\users\\nilve\\onedrive\\documents\\2026-1\\program 3\\lab07\\gigachadsys\\gigachadsys\\gigachadsys\\components\\pages\\notfound.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|solutionrelative:gigachadsys\\components\\pages\\notfound.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|c:\\users\\nilve\\onedrive\\documents\\2026-1\\program 3\\lab07\\gigachadsys\\gigachadsys\\gigachadsys\\components\\pages\\entrenadorinicio.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|solutionrelative:gigachadsys\\components\\pages\\entrenadorinicio.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|c:\\users\\nilve\\onedrive\\documents\\2026-1\\program 3\\lab07\\gigachadsys\\gigachadsys\\gigachadsys\\components\\layout\\entrenadorlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|solutionrelative:gigachadsys\\components\\layout\\entrenadorlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|c:\\users\\nilve\\onedrive\\documents\\2026-1\\program 3\\lab07\\gigachadsys\\gigachadsys\\gigachadsys\\components\\layout\\sociolayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE01D397-FBA8-6EE1-8242-D8DB23479393}|GigaChadSys\\GigaChadSys.csproj|solutionrelative:gigachadsys\\components\\layout\\sociolayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B493A6-FD77-36B0-CF0B-E5F23BFA99E1}|gigachadsys-model\\GigaChadSysModel.csproj|c:\\users\\nilve\\onedrive\\documents\\2026-1\\program 3\\lab07\\gigachadsys\\gigachadsys\\gigachadsys-model\\membresia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B493A6-FD77-36B0-CF0B-E5F23BFA99E1}|gigachadsys-model\\GigaChadSysModel.csproj|solutionrelative:gigachadsys-model\\membresia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminInicio.razor",
+              "DocumentMoniker": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Pages\\AdminInicio.razor",
+              "RelativeDocumentMoniker": "GigaChadSys\\Components\\Pages\\AdminInicio.razor",
+              "ToolTip": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Pages\\AdminInicio.razor",
+              "RelativeToolTip": "GigaChadSys\\Components\\Pages\\AdminInicio.razor",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T14:06:30.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotFound.razor",
+              "DocumentMoniker": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Pages\\NotFound.razor",
+              "RelativeDocumentMoniker": "GigaChadSys\\Components\\Pages\\NotFound.razor",
+              "ToolTip": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Pages\\NotFound.razor",
+              "RelativeToolTip": "GigaChadSys\\Components\\Pages\\NotFound.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T14:00:53.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "GigaChadSys\\wwwroot\\app.css",
+              "ToolTip": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\wwwroot\\app.css",
+              "RelativeToolTip": "GigaChadSys\\wwwroot\\app.css",
+              "ViewState": "AgIAAOIDAAAAAAAAAAAgwAMEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-02T13:58:16.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EntrenadorInicio.razor",
+              "DocumentMoniker": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Pages\\EntrenadorInicio.razor",
+              "RelativeDocumentMoniker": "GigaChadSys\\Components\\Pages\\EntrenadorInicio.razor",
+              "ToolTip": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Pages\\EntrenadorInicio.razor",
+              "RelativeToolTip": "GigaChadSys\\Components\\Pages\\EntrenadorInicio.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T13:58:00.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EntrenadorLayout.razor",
+              "DocumentMoniker": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Layout\\EntrenadorLayout.razor",
+              "RelativeDocumentMoniker": "GigaChadSys\\Components\\Layout\\EntrenadorLayout.razor",
+              "ToolTip": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Layout\\EntrenadorLayout.razor",
+              "RelativeToolTip": "GigaChadSys\\Components\\Layout\\EntrenadorLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T13:57:32.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SocioLayout.razor",
+              "DocumentMoniker": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Layout\\SocioLayout.razor",
+              "RelativeDocumentMoniker": "GigaChadSys\\Components\\Layout\\SocioLayout.razor",
+              "ToolTip": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Layout\\SocioLayout.razor",
+              "RelativeToolTip": "GigaChadSys\\Components\\Layout\\SocioLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T13:47:17.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Membresia.cs",
+              "DocumentMoniker": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\gigachadsys-model\\Membresia.cs",
+              "RelativeDocumentMoniker": "gigachadsys-model\\Membresia.cs",
+              "ToolTip": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\gigachadsys-model\\Membresia.cs",
+              "RelativeToolTip": "gigachadsys-model\\Membresia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:46:24.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminLayout.razor",
+              "DocumentMoniker": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Layout\\AdminLayout.razor",
+              "RelativeDocumentMoniker": "GigaChadSys\\Components\\Layout\\AdminLayout.razor",
+              "ToolTip": "C:\\Users\\nilve\\OneDrive\\Documents\\2026-1\\PROGRAM 3\\LAB07\\GigaChadSys\\GigaChadSys\\GigaChadSys\\Components\\Layout\\AdminLayout.razor",
+              "RelativeToolTip": "GigaChadSys\\Components\\Layout\\AdminLayout.razor",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T13:45:50.374Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

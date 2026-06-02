@@ -1,0 +1,39 @@
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.csproj.AssemblyReference.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.AssemblyInfoInputs.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.AssemblyInfo.cs
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.csproj.CoreCompileInputs.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysBL.deps.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysBL.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysBL.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysDAO.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysDBManager.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysDAO.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysDBManager.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChad.B0C4CCA0.Up2Date
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\refint\GigaChadSysBL.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\ref\GigaChadSysBL.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysBL.deps.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysBL.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysBL.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysDAO.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysDBManager.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysDAO.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysDBManager.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\bin\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.csproj.AssemblyReference.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.AssemblyInfoInputs.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.AssemblyInfo.cs
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.csproj.CoreCompileInputs.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChad.B0C4CCA0.Up2Date
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\refint\GigaChadSysBL.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\ref\GigaChadSysBL.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-business-logic\obj\Debug\net10.0\GigaChadSysBL.sourcelink.json

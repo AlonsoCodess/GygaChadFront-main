@@ -1,0 +1,35 @@
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.csproj.AssemblyReference.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.AssemblyInfoInputs.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.AssemblyInfo.cs
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.csproj.CoreCompileInputs.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDAO.deps.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDAO.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDAO.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDBManager.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDBManager.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChad.A4C11DE1.Up2Date
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\refint\GigaChadSysDAO.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\ref\GigaChadSysDAO.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDAO.deps.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDAO.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDAO.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDBManager.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysDBManager.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\bin\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.csproj.AssemblyReference.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.AssemblyInfoInputs.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.AssemblyInfo.cs
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.csproj.CoreCompileInputs.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChad.A4C11DE1.Up2Date
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\refint\GigaChadSysDAO.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\ref\GigaChadSysDAO.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-dao\obj\Debug\net10.0\GigaChadSysDAO.sourcelink.json

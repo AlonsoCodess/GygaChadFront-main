@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="gigachadsys-business-logic/GigaChadSysBL.csproj" />
+  <Project Path="gigachadsys-dao/GigaChadSysDAO.csproj" />
+  <Project Path="gigachadsys-db-manager/GigaChadSysDBManager.csproj" />
+  <Project Path="gigachadsys-model/GigaChadSysModel.csproj" />
+  <Project Path="GigaChadSys/GigaChadSys.csproj" />
+</Solution>

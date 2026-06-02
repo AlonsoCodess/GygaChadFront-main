@@ -1,0 +1,23 @@
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\bin\Debug\net10.0\GigaChadSysModel.deps.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\bin\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\bin\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.AssemblyInfoInputs.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.AssemblyInfo.cs
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.csproj.CoreCompileInputs.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\refint\GigaChadSysModel.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\ref\GigaChadSysModel.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\bin\Debug\net10.0\GigaChadSysModel.deps.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\bin\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\bin\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.AssemblyInfoInputs.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.AssemblyInfo.cs
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.csproj.CoreCompileInputs.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\refint\GigaChadSysModel.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\ref\GigaChadSysModel.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\gigachadsys-model\obj\Debug\net10.0\GigaChadSysModel.sourcelink.json

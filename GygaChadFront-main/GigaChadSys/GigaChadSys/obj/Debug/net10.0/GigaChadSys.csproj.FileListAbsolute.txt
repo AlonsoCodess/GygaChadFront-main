@@ -1,0 +1,226 @@
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\appsettings.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.staticwebassets.runtime.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.staticwebassets.endpoints.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.exe
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.deps.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.runtimeconfig.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\EmbeddedAttribute.cs
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.AssemblyInfoInputs.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.AssemblyInfo.cs
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.csproj.CoreCompileInputs.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\Components\Layout\ReconnectModal.razor.rz.scp.css
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\bundle\GigaChadSys.styles.css
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\projectbundle\GigaChadSys.bundle.scp.css
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\ztiqivp8fr-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\e1w70y7mzb-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\ps894xbsee-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\8t10n7bpdw-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\cacl5556ha-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\bc70zjdlff-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\qpbut1ju76-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\dw0u6wocmh-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\3619qx2am0-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\8lq0htfqpf-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\l1phh1c3uv-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\0rl0zryiwn-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\av0dt51qbq-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\ieyyvqrz85-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\82o6fg67i4-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\kpjtliv1t5-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\f9yz6qa2is-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\vjuvx1tmz9-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\wznypzqbec-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\nn7qw3a814-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\7x3q7u7tov-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\xt5ul8lb6w-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\7gv79yddsi-{0}-06098lyss8-06098lyss8.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\s8kcpvi296-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\xg5k1bvija-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\kctz258v9j-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\d4qbbte13x-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\cf8zu9gt8t-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\79weqzfrsu-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\3eq2l3w14i-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\hwd3y71duv-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\66q7gq93jj-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\whzbndwcre-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\atdvhzntgk-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\b06mez1dgw-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\ee36wm9dvi-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\wwdr0ntnjn-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\wp1tlx0s5s-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\aktj6mx7zz-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\60r2mpxhsf-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\uowu65xsa3-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\fx9g60chkb-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\yj7szc7xjz-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\nyj1zspaf2-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\4d7p4zpbox-{0}-abdmv1u4y3-abdmv1u4y3.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\fto0xp4rj8-{0}-ej96puwv3k-ej96puwv3k.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\bn7tnv23xv-{0}-cj5793hgrt-cj5793hgrt.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\dm3b60mtfi-{0}-525ra2avr9-525ra2avr9.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\zxv1q0cpq4-{0}-525ra2avr9-525ra2avr9.gz
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\refint\GigaChadSys.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.genruntimeconfig.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\ref\GigaChadSys.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.csproj.AssemblyReference.cache
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\BouncyCastle.Cryptography.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\Google.Protobuf.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\K4os.Compression.LZ4.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\K4os.Hash.xxHash.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\MySql.Data.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\ZstdSharp.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysBL.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysDAO.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysDBManager.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysBL.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysDAO.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysDBManager.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChad.534E0E91.Up2Date
+C:\Users\nilve\OneDrive\Documents\2026-1\PROGRAM 3\LAB07\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\p1dlt29q2y-{0}-iqm8j46gij-iqm8j46gij.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\appsettings.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.staticwebassets.runtime.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.staticwebassets.endpoints.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.exe
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.deps.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.runtimeconfig.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSys.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\BouncyCastle.Cryptography.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\Google.Protobuf.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\K4os.Compression.LZ4.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\K4os.Hash.xxHash.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\MySql.Data.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\ZstdSharp.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysBL.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysDAO.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysDBManager.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysModel.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysBL.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysDAO.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysDBManager.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\bin\Debug\net10.0\GigaChadSysModel.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\EmbeddedAttribute.cs
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.csproj.AssemblyReference.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.AssemblyInfoInputs.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.AssemblyInfo.cs
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.csproj.CoreCompileInputs.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\Components\Layout\ReconnectModal.razor.rz.scp.css
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\bundle\GigaChadSys.styles.css
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\scopedcss\projectbundle\GigaChadSys.bundle.scp.css
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\ztiqivp8fr-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\e1w70y7mzb-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\ps894xbsee-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\8t10n7bpdw-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\cacl5556ha-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\bc70zjdlff-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\qpbut1ju76-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\dw0u6wocmh-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\3619qx2am0-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\8lq0htfqpf-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\l1phh1c3uv-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\0rl0zryiwn-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\av0dt51qbq-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\ieyyvqrz85-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\82o6fg67i4-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\kpjtliv1t5-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\f9yz6qa2is-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\vjuvx1tmz9-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\wznypzqbec-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\nn7qw3a814-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\7x3q7u7tov-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\xt5ul8lb6w-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\7gv79yddsi-{0}-06098lyss8-06098lyss8.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\s8kcpvi296-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\xg5k1bvija-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\kctz258v9j-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\d4qbbte13x-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\cf8zu9gt8t-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\79weqzfrsu-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\3eq2l3w14i-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\hwd3y71duv-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\66q7gq93jj-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\whzbndwcre-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\atdvhzntgk-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\b06mez1dgw-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\ee36wm9dvi-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\wwdr0ntnjn-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\wp1tlx0s5s-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\aktj6mx7zz-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\60r2mpxhsf-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\uowu65xsa3-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\fx9g60chkb-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\yj7szc7xjz-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\nyj1zspaf2-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\4d7p4zpbox-{0}-abdmv1u4y3-abdmv1u4y3.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\fto0xp4rj8-{0}-hwaxidwiwj-hwaxidwiwj.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\bn7tnv23xv-{0}-xbbil6v7co-xbbil6v7co.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\dm3b60mtfi-{0}-525ra2avr9-525ra2avr9.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\zxv1q0cpq4-{0}-525ra2avr9-525ra2avr9.gz
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChad.534E0E91.Up2Date
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\refint\GigaChadSys.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.pdb
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.genruntimeconfig.cache
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\ref\GigaChadSys.dll
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\GigaChadSys.sourcelink.json
+C:\Users\kenny\Desktop\FCI\progra3\labs\TA\GigaChadSys\GigaChadSys\GigaChadSys\obj\Debug\net10.0\compressed\p1dlt29q2y-{0}-c18ih9k6xo-c18ih9k6xo.gz
